@@ -324,3 +324,20 @@ detected_utc,match_id,league_id,league,country,home,away,kickoff_utc,event,old,n
 2026-11-28 10:54:58,1000024842,306,World Cup U17,INT,Ecuador U17/Greece U17,Australia U17/Senegal U17,2026-12-04T00:00:00.000Z,ЧАС УТОЧНЕНО,03.12 02:00,04.12 02:00,7985,1,https://www.fotmob.com/match/1000024842
 2026-11-28 10:54:58,1000024843,306,World Cup U17,INT,Japan U17/South Korea U17,Colombia U17/Egypt U17,2026-12-04T00:00:00.000Z,ЧАС УТОЧНЕНО,03.12 02:00,04.12 02:00,7985,1,https://www.fotmob.com/match/1000024843
 2026-11-28 10:54:58,1000024844,306,World Cup U17,INT,China U17/Serbia U17,France U17/Uganda U17,2026-12-04T00:00:00.000Z,ЧАС УТОЧНЕНО,03.12 02:00,04.12 02:00,7985,1,https://www.fotmob.com/match/1000024844
+2026-11-28 18:33:26,5862773,8935,II Liga,POL,Olimpia Grudziądz,Avia Świdnik,2026-11-28T11:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-423,1,https://www.fotmob.com/match/5862773
+2026-11-28 18:33:26,5906593,117,National League,ENG,Harrogate Town,Yeovil Town,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5906593
+2026-11-28 18:33:26,5949377,8947,Northern Premier Division,ENG,Gainsborough,Alfreton Town,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5949377
+2026-11-28 18:33:26,5949376,8947,Northern Premier Division,ENG,Guiseley,Whitby,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5949376
+2026-11-28 18:33:26,5882167,116,Premier League,WAL,Holywell Town,Llandudno FC,2026-11-28T17:15:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-78,1,https://www.fotmob.com/match/5882167
+2026-11-28 18:33:26,5911271,512,Regionalliga West,GER,FC Bocholt,VfB Hilden,2026-11-28T13:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-333,1,https://www.fotmob.com/match/5911271
+2026-11-28 18:33:26,5953557,8947,Southern Premier Division Central,ENG,Anstey Nomads,Stratford Town,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5953557
+2026-11-28 18:33:26,5954026,8947,Southern Premier Division South,ENG,Plymouth Parkway,Sholing,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5954026
+2026-11-28 18:33:26,5954028,8947,Southern Premier Division South,ENG,Taunton Town,Gosport Borough,2026-11-28T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-213,1,https://www.fotmob.com/match/5954028
+2026-11-28 18:33:26,5956786,9195,Tweede Divisie,NED,Koninklijke HFC,RKAV Volendam,2026-11-28T13:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-333,1,https://www.fotmob.com/match/5956786
+2026-11-28 18:33:26,5956788,9195,Tweede Divisie,NED,HHC,Katwijk,2026-11-28T13:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-303,1,https://www.fotmob.com/match/5956788
+2026-11-28 18:33:26,5956789,9195,Tweede Divisie,NED,Rijnsburgse Boys,Spakenburg,2026-11-28T13:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-303,1,https://www.fotmob.com/match/5956789
+2026-11-28 18:33:26,5956792,9195,Tweede Divisie,NED,Kozakken Boys,AFC,2026-11-28T14:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-273,1,https://www.fotmob.com/match/5956792
+2026-11-28 18:33:26,6580846,130,Major League Soccer Playoff,USA,Portland Timbers,FC Dallas,2026-11-29T03:45:00.000Z,ЧАС УТОЧНЕНО,29.11 05:30,29.11 05:45,552,1,https://www.fotmob.com/match/6580846
+2026-11-28 18:33:26,5832973,111,Eerste Divisie,NED,FC Volendam,FC Eindhoven,2026-11-29T11:15:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,1002,1,https://www.fotmob.com/match/5832973
+2026-11-28 18:33:26,5760543,270,First Professional League,BUL,Botev Vratsa,Ludogorets Razgrad,2026-11-29T13:15:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,28.11 15:15,29.11 15:15,1122,1,https://www.fotmob.com/match/5760543
+2026-11-28 18:33:27,1000015040,182,Super Liga,SRB,FK Zemun,FK Radnički 1923,2026-11-30T13:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,28.11 15:00,30.11 15:00,2547,1,https://www.fotmob.com/match/1000015040
