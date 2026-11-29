@@ -344,3 +344,23 @@ detected_utc,match_id,league_id,league,country,home,away,kickoff_utc,event,old,n
 2026-11-28 23:55:28,5955127,537,Premier Soccer League,RSA,AmaZulu FC,Milford FC,2026-11-28T13:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-625,1,https://www.fotmob.com/match/5955127
 2026-11-28 23:55:29,1000022725,11026,Super Cup,UAE,Al-Ain,Shabab Al-Ahli Dubai FC,2026-11-29T15:45:00.000Z,ЧАС УТОЧНЕНО,29.11 17:30,29.11 17:45,950,1,https://www.fotmob.com/match/1000022725
 2026-11-29 04:20:27,5989899,516,Ligue 1,ALG,ASO Chlef,Olympique Akbou,2026-12-05T16:45:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,21.11 18:00,05.12 18:45,9385,1,https://www.fotmob.com/match/5989899
+2026-11-29 13:32:56,5760543,270,First Professional League,BUL,Botev Vratsa,Ludogorets Razgrad,2026-11-29T13:15:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-18,1,https://www.fotmob.com/match/5760543
+2026-11-29 13:32:56,5760542,270,First Professional League,BUL,Septemvri Sofia,Levski Sofia,2026-11-29T15:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 16:00,29.11 17:00,87,1,https://www.fotmob.com/match/5760542
+2026-11-29 13:32:56,5862771,8935,II Liga,POL,Sokół Kleczew,Zawisza Bydgoszcz,2026-11-29T11:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-153,1,https://www.fotmob.com/match/5862771
+2026-11-29 13:32:56,6141489,529,Premier League,KUW,Al Sahel SC,Al-Shabab SC,2026-11-29T14:20:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 18:40,29.11 16:20,47,1,https://www.fotmob.com/match/6141489
+2026-11-29 13:32:56,5911974,512,Regionalliga North,GER,Bremer SV,Lübeck,2026-11-29T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-63,1,https://www.fotmob.com/match/5911974
+2026-11-29 13:32:56,5911978,512,Regionalliga North,GER,1. FC Phönix Lübeck,Kickers Emden,2026-11-29T13:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-33,1,https://www.fotmob.com/match/5911978
+2026-11-29 13:32:56,5911981,512,Regionalliga North,GER,St. Pauli II,Hannover 96 II,2026-11-29T13:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-33,1,https://www.fotmob.com/match/5911981
+2026-11-29 13:32:56,5916130,512,Regionalliga Southwest,GER,SG Barockstadt Fulda Lehnerz,Eintracht Trier,2026-11-29T13:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-33,1,https://www.fotmob.com/match/5916130
+2026-11-29 13:32:56,5874291,9096,Second Professional League,BUL,Etar,Nesebar,2026-11-29T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-63,1,https://www.fotmob.com/match/5874291
+2026-11-29 13:32:56,5874294,9096,Second Professional League,BUL,Ludogorets Razgrad II,Rilski Sportist,2026-11-29T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-63,1,https://www.fotmob.com/match/5874294
+2026-11-29 13:32:56,5874297,9096,Second Professional League,BUL,Spartak Pleven,Yantra,2026-11-29T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-63,1,https://www.fotmob.com/match/5874297
+2026-11-29 13:32:56,1000015775,253,FNL,CZE,FC Vlašim,Karviná,2026-11-29T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-63,1,https://www.fotmob.com/match/1000015775
+2026-11-29 13:32:56,1000015773,253,FNL,CZE,Baník Ostrava B,Kladno,2026-11-29T13:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-3,1,https://www.fotmob.com/match/1000015773
+2026-11-29 13:32:56,1000015772,253,FNL,CZE,Opava,Příbram,2026-11-30T16:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,1587,1,https://www.fotmob.com/match/1000015772
+2026-11-29 13:32:57,1000017478,199,Division Profesional,PAR,2 de Mayo,Nacional,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017478
+2026-11-29 13:32:57,1000017482,199,Division Profesional,PAR,Guaraní,Sportivo Trinidense,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017482
+2026-11-29 13:32:57,1000017480,199,Division Profesional,PAR,Olimpia,Sportivo San Lorenzo,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017480
+2026-11-29 13:32:57,1000017481,199,Division Profesional,PAR,Recoleta,Luqueño,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017481
+2026-11-29 13:32:57,1000017477,199,Division Profesional,PAR,Rubio Ñú,Cerro Porteño,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017477
+2026-11-29 13:32:57,1000017479,199,Division Profesional,PAR,Sportivo Ameliano,Libertad,2026-12-02T00:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 02:00,02.12 02:00,3507,1,https://www.fotmob.com/match/1000017479
