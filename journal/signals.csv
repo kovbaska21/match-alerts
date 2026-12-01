@@ -384,3 +384,42 @@ detected_utc,match_id,league_id,league,country,home,away,kickoff_utc,event,old,n
 2026-11-30 02:48:24,5975119,522,Premier League,GHA,Samartex,Port City,2026-12-06T15:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 17:00,06.12 17:00,9372,1,https://www.fotmob.com/match/5975119
 2026-11-30 02:48:24,5975121,522,Premier League,GHA,Young Apostles,Bibiani Gold Stars,2026-12-06T15:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,29.11 17:00,06.12 17:00,9372,1,https://www.fotmob.com/match/5975121
 2026-11-30 02:48:24,1000022413,11020,SWF Scottish Cup - 3rd Round,SCO,FC Kilmarnock Ladies (W),Hibernian LFC (W),2026-12-06T17:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,22.11 15:00,06.12 19:00,9492,1,https://www.fotmob.com/match/1000022413
+2026-12-01 02:44:25,5760542,270,First Professional League,BUL,Septemvri Sofia,Levski Sofia,2026-11-30T14:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-764,1,https://www.fotmob.com/match/5760542
+2026-12-01 02:44:25,5874289,9096,Second Professional League,BUL,FC Chernomorets Burgas,Lokomotiv Gorna Oryahovitsa,2026-11-30T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-854,1,https://www.fotmob.com/match/5874289
+2026-12-01 02:44:25,5874290,9096,Second Professional League,BUL,PFC CSKA Sofia II,Vihren Sandanski,2026-11-30T12:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-854,1,https://www.fotmob.com/match/5874290
+2026-12-01 02:44:25,5874293,9096,Second Professional League,BUL,Hebar,Beroe,2026-11-30T15:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-704,1,https://www.fotmob.com/match/5874293
+2026-12-01 02:44:25,1000019197,9084,Premier League 2,ENG,Blackburn Rovers U21,Arsenal U21,2026-11-30T19:00:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,-464,1,https://www.fotmob.com/match/1000019197
+2026-12-01 02:44:25,5760540,270,First Professional League,BUL,Dunav Ruse,CSKA Sofia,2026-12-01T16:30:00.000Z,ПЕРЕНЕСЕНО,за розкладом,PP,826,1,https://www.fotmob.com/match/5760540
+2026-12-01 02:44:25,5903871,256,A-Liga,DEN,ASA Aarhus (W),FC København (W),2026-12-02T18:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,21.11 14:00,02.12 20:00,2356,1,https://www.fotmob.com/match/5903871
+2026-12-01 02:44:25,6833932,8965,Primera Nacional Promotion Playoff,ARG,Deportivo Madryn,Atlanta,2026-12-02T22:00:00.000Z,ЧАС УТОЧНЕНО,05.12 23:00,03.12 00:00,2596,1,https://www.fotmob.com/match/6833932
+2026-12-01 02:44:25,6833931,8965,Primera Nacional Promotion Playoff,ARG,Colón,Tristán Suárez,2026-12-02T23:00:00.000Z,ЧАС УТОЧНЕНО,05.12 23:00,03.12 01:00,2656,1,https://www.fotmob.com/match/6833931
+2026-12-01 02:44:25,5200717,540,Superliga,UZB,Mashal Muborak,Neftchi Fargona,2026-12-02T11:00:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,02.12 13:00,1936,1,https://www.fotmob.com/match/5200717
+2026-12-01 02:44:25,1000017481,199,Division Profesional,PAR,Recoleta,Luqueño,2026-12-02T22:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,03.12 00:00,2596,1,https://www.fotmob.com/match/1000017481
+2026-12-01 02:44:26,6834877,68,Allsvenskan Qualification,SWE,Varbergs BoIS FC,Örgryte,2026-12-03T18:00:00.000Z,ЧАС УТОЧНЕНО,03.12 15:00,03.12 20:00,3796,1,https://www.fotmob.com/match/6834877
+2026-12-01 02:44:26,5200720,540,Superliga,UZB,Pakhtakor Tashkent,Sogdiana,2026-12-03T09:00:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 11:00,3256,1,https://www.fotmob.com/match/5200720
+2026-12-01 02:44:26,5200719,540,Superliga,UZB,AGMK,Andijon,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200719
+2026-12-01 02:44:26,5200714,540,Superliga,UZB,Bunyodkor Tashkent,Qizilqum Zarafshon,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200714
+2026-12-01 02:44:26,5200715,540,Superliga,UZB,Dinamo Samarkand,Surkhon-2011,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200715
+2026-12-01 02:44:26,5200716,540,Superliga,UZB,Lokomotiv Tashkent,Buxoro,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200716
+2026-12-01 02:44:26,5200718,540,Superliga,UZB,Navbahor Namangan,Kokand 1912,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200718
+2026-12-01 02:44:26,5200721,540,Superliga,UZB,Xorazm,Nasaf Qarshi,2026-12-03T11:15:00.000Z,ЧАС УТОЧНЕНО,03.12 18:00,03.12 13:15,3391,1,https://www.fotmob.com/match/5200721
+2026-12-01 02:44:26,1000017477,199,Division Profesional,PAR,Rubio Ñú,Cerro Porteño,2026-12-03T22:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,04.12 00:00,4036,1,https://www.fotmob.com/match/1000017477
+2026-12-01 02:44:26,1000022861,230,Liga MX - Apertura - Semi-finals,MEX,Toluca,Cruz Azul,2026-12-03T02:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,03.12 04:00,2836,1,https://www.fotmob.com/match/1000022861
+2026-12-01 02:44:26,1000024845,306,World Cup U17,INT,Italy U17,Belgium U17,2026-12-03T13:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,03.12 02:00,03.12 15:00,3496,1,https://www.fotmob.com/match/1000024845
+2026-12-01 02:44:26,1000024840,306,World Cup U17,INT,Croatia U17,Argentina U17,2026-12-03T14:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,03.12 02:00,03.12 16:00,3556,1,https://www.fotmob.com/match/1000024840
+2026-12-01 02:44:26,1000024846,306,World Cup U17,INT,Brazil U17,Morocco U17,2026-12-03T15:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,03.12 02:00,03.12 17:00,3616,1,https://www.fotmob.com/match/1000024846
+2026-12-01 02:44:26,1000024839,306,World Cup U17,INT,Spain U17,Ireland U17,2026-12-03T16:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,03.12 02:00,03.12 18:00,3676,1,https://www.fotmob.com/match/1000024839
+2026-12-01 02:44:26,5803332,110,Ligue 2,FRA,Montpellier,Nantes,2026-12-04T19:00:00.000Z,ЧАС УТОЧНЕНО,05.12 15:00,04.12 21:00,5296,1,https://www.fotmob.com/match/5803332
+2026-12-01 02:44:26,1000017480,199,Division Profesional,PAR,Olimpia,Sportivo San Lorenzo,2026-12-04T20:30:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,04.12 22:30,5386,1,https://www.fotmob.com/match/1000017480
+2026-12-01 02:44:26,1000017482,199,Division Profesional,PAR,Guaraní,Sportivo Trinidense,2026-12-04T23:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,05.12 01:00,5536,1,https://www.fotmob.com/match/1000017482
+2026-12-01 02:44:26,1000022860,230,Liga MX - Apertura - Semi-finals,MEX,Monterrey,Chivas,2026-12-04T03:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,04.12 05:00,4336,1,https://www.fotmob.com/match/1000022860
+2026-12-01 02:44:26,1000017478,199,Division Profesional,PAR,2 de Mayo,Nacional,2026-12-05T21:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,05.12 23:00,6856,1,https://www.fotmob.com/match/1000017478
+2026-12-01 02:44:26,1000017479,199,Division Profesional,PAR,Sportivo Ameliano,Libertad,2026-12-05T21:00:00.000Z,ЗМІНИЛИ ЧАС ПОЧАТКУ,02.12 02:00,05.12 23:00,6856,1,https://www.fotmob.com/match/1000017479
+2026-12-01 02:44:26,1000022045,246,Serie A - Championship Round,ECU,Aucas,Universidad Católica,2026-12-05T21:30:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,05.12 23:30,6886,1,https://www.fotmob.com/match/1000022045
+2026-12-01 02:44:26,1000022044,246,Serie A - Championship Round,ECU,LDU de Quito,Independiente del Valle,2026-12-05T21:30:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,05.12 23:30,6886,1,https://www.fotmob.com/match/1000022044
+2026-12-01 02:44:26,1000022086,246,Serie A - Relegation Round,ECU,Manta,Mushuc Runa,2026-12-05T19:00:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,05.12 21:00,6736,1,https://www.fotmob.com/match/1000022086
+2026-12-01 02:44:26,1000022863,230,Liga MX - Apertura - Semi-finals,MEX,Cruz Azul,Toluca,2026-12-06T03:00:00.000Z,ЧАС УТОЧНЕНО,05.12 02:00,06.12 05:00,7216,1,https://www.fotmob.com/match/1000022863
+2026-12-01 02:44:26,1000022046,246,Serie A - Championship Round,ECU,Barcelona SC,CSD Macará,2026-12-06T21:30:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,06.12 23:30,8326,1,https://www.fotmob.com/match/1000022046
+2026-12-01 02:44:26,1000022088,246,Serie A - Relegation Round,ECU,Deportivo Cuenca,Delfín,2026-12-06T19:00:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,06.12 21:00,8176,1,https://www.fotmob.com/match/1000022088
+2026-12-01 02:44:26,1000022087,246,Serie A - Relegation Round,ECU,Técnico Universitario,Orense,2026-12-06T19:00:00.000Z,ЧАС УТОЧНЕНО,06.12 02:00,06.12 21:00,8176,1,https://www.fotmob.com/match/1000022087
+2026-12-01 02:44:27,1000022862,230,Liga MX - Apertura - Semi-finals,MEX,Chivas,Monterrey,2026-12-07T02:07:00.000Z,ЧАС УТОЧНЕНО,05.12 02:00,07.12 04:07,8603,1,https://www.fotmob.com/match/1000022862
